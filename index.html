@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Прототипы сайтов — Вайбик</title>
+<meta name="description" content="Прототипы и концепты сайтов студии Вайбик: разные стили, которые можно посмотреть вживую.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/onest-var-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/unbounded-var-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hdr">
+  <a class="logo" href="./" aria-label="Вайбик — прототипы сайтов">
+    <span class="logo__name">Вайбик</span>
+    <span class="logo__sub">студия сайтов</span>
+  </a>
+  <a class="hdr__link" href="https://t.me/bilarius" target="_blank" rel="noopener">Telegram @bilarius</a>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="tiny"><i class="dot"></i>Вайбик</p>
+    <h1 class="mega">Прототипы <span class="grey">сайтов</span></h1>
+    <p class="lede">Разные стили сайтов, которые можно открыть и посмотреть вживую.</p>
+  </section>
+
+  <section class="tools" aria-label="Поиск и фильтры">
+    <label class="search">
+      <span class="sr">Поиск по названию или описанию</span>
+      <input id="q" type="search" placeholder="Поиск по названию или описанию" autocomplete="off">
+    </label>
+    <label class="check">
+      <input id="onlyProto" type="checkbox" checked>
+      <span class="check__box" aria-hidden="true"></span>
+      <span>Только с прототипом</span>
+    </label>
+    <p class="count tiny" id="count" aria-live="polite"></p>
+  </section>
+
+  <section class="grid" id="grid" aria-live="polite"></section>
+  <p class="empty" id="empty" hidden>Ничего не найдено. Попробуйте другой запрос.</p>
+  <noscript><p class="empty">Для просмотра витрины включите JavaScript.</p></noscript>
+</main>
+
+<footer class="ftr">
+  <span class="ftr__copy">© Вайбик</span>
+  <nav class="ftr__nav" aria-label="Контакты">
+    <a href="https://t.me/bilarius" target="_blank" rel="noopener">Telegram @bilarius</a>
+    <a href="https://github.com/bilarius1-tech" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <span class="ftr__copy" id="updated"></span>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

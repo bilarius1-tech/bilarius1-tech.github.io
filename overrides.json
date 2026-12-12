@@ -1,0 +1,8 @@
+{
+  "_comment": "Ручные настройки карточек. Ключ — имя репозитория. Поля: title, description, tags, hidden, pin, order. Подробно — в README.md.",
+  "repos": {
+    "dnk-clinic-assets": {
+      "hidden": true
+    }
+  }
+}

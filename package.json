@@ -1,0 +1,13 @@
+{
+  "name": "bilarius1-tech.github.io",
+  "private": true,
+  "type": "module",
+  "description": "Витрина прототипов сайтов bilarius1-tech",
+  "scripts": {
+    "build": "node scripts/build-data.mjs",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  }
+}
