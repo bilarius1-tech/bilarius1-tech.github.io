@@ -61,5 +61,8 @@ const repos = all
   });
 
 await mkdir("data", { recursive: true });
-await writeFile("data/repos.json", JSON.stringify({ generatedAt: new Date().toISOString(), repos }, null, 2) + "\n");
+// время генерации меняем, только если изменился сам список — чтобы не было пустых коммитов каждый день
+const same = JSON.stringify(prev.repos || []) === JSON.stringify(repos);
+const generatedAt = same && prev.generatedAt ? prev.generatedAt : new Date().toISOString();
+await writeFile("data/repos.json", JSON.stringify({ generatedAt, repos }, null, 2) + "\n");
 console.log("Репозиториев в списке API: " + all.length + ", карточек: " + repos.length + ", с прототипом: " + repos.filter((r) => r.protoUrl).length);
