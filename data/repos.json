@@ -1,6 +1,45 @@
 {
-  "generatedAt": "2026-12-12T09:54:42.104Z",
+  "generatedAt": "2026-12-14T18:28:12.082Z",
   "repos": [
+    {
+      "name": "vaybik-tarify",
+      "title": "vaybik-tarify",
+      "description": "",
+      "tags": [],
+      "hidden": false,
+      "pin": false,
+      "order": null,
+      "updated": "2026-12-14T15:56:26Z",
+      "repoUrl": "https://github.com/bilarius1-tech/vaybik-tarify",
+      "protoUrl": "https://bilarius1-tech.github.io/vaybik-tarify/",
+      "preview": "previews/vaybik-tarify.jpg"
+    },
+    {
+      "name": "ihs-school-moscow-concepts",
+      "title": "ihs-school-moscow-concepts",
+      "description": "Концепты страницы школы IHS MHL в Москве: Монстр и Орёл",
+      "tags": [],
+      "hidden": false,
+      "pin": false,
+      "order": null,
+      "updated": "2026-12-14T14:20:06Z",
+      "repoUrl": "https://github.com/bilarius1-tech/ihs-school-moscow-concepts",
+      "protoUrl": "https://bilarius1-tech.github.io/ihs-school-moscow-concepts/",
+      "preview": "previews/ihs-school-moscow-concepts.jpg"
+    },
+    {
+      "name": "vaybik-hub",
+      "title": "vaybik-hub",
+      "description": "Админка хаба Вайбик (vaybik.ru/admin): ТЗ, дизайн, правила и промпты для агентов Cursor",
+      "tags": [],
+      "hidden": false,
+      "pin": false,
+      "order": null,
+      "updated": "2026-12-13T19:45:46Z",
+      "repoUrl": "https://github.com/bilarius1-tech/vaybik-hub",
+      "protoUrl": null,
+      "preview": null
+    },
     {
       "name": "vaybik-konstruktor",
       "title": "vaybik-konstruktor",
@@ -54,19 +93,6 @@
       "preview": "previews/voroba-music-prototype.jpg"
     },
     {
-      "name": "nordic-builder",
-      "title": "nordic-builder",
-      "description": "Nordic Builder — автономный конструктор сайтов в скандинавском стиле",
-      "tags": [],
-      "hidden": false,
-      "pin": false,
-      "order": null,
-      "updated": "2026-12-08T11:46:38Z",
-      "repoUrl": "https://github.com/bilarius1-tech/nordic-builder",
-      "protoUrl": null,
-      "preview": null
-    },
-    {
       "name": "agroviking-prototype",
       "title": "agroviking-prototype",
       "description": "ТД АгроВикинг: кликабельный прототип (noindex)",
@@ -78,19 +104,6 @@
       "repoUrl": "https://github.com/bilarius1-tech/agroviking-prototype",
       "protoUrl": "https://bilarius1-tech.github.io/agroviking-prototype/",
       "preview": "previews/agroviking-prototype.jpg"
-    },
-    {
-      "name": "vaybik-hub",
-      "title": "vaybik-hub",
-      "description": "Админка хаба Вайбик (vaybik.ru/admin): ТЗ, дизайн, правила и промпты для агентов Cursor",
-      "tags": [],
-      "hidden": false,
-      "pin": false,
-      "order": null,
-      "updated": "2026-12-03T11:56:38Z",
-      "repoUrl": "https://github.com/bilarius1-tech/vaybik-hub",
-      "protoUrl": null,
-      "preview": null
     },
     {
       "name": "ekspertsertifikaciya-concept",
