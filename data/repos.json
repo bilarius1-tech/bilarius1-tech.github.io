@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-15T22:36:15.795Z",
+  "generatedAt": "2026-12-16T13:56:26.274Z",
   "repos": [
+    {
+      "name": "ask-crane-dashboard",
+      "title": "ask-crane-dashboard",
+      "description": "Демо-дашборд автоматизации для кранового завода АСК (цифры примерные, noindex)",
+      "tags": [],
+      "hidden": false,
+      "pin": false,
+      "order": null,
+      "updated": "2026-12-16T12:27:19Z",
+      "repoUrl": "https://github.com/bilarius1-tech/ask-crane-dashboard",
+      "protoUrl": "https://bilarius1-tech.github.io/ask-crane-dashboard/",
+      "preview": "previews/ask-crane-dashboard.jpg"
+    },
     {
       "name": "vaybik-tarify",
       "title": "vaybik-tarify",
