@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-16T13:56:26.274Z",
+  "generatedAt": "2026-12-18T09:07:25.366Z",
   "repos": [
+    {
+      "name": "vaybik-hub",
+      "title": "vaybik-hub",
+      "description": "Админка хаба Вайбик (vaybik.ru/admin): ТЗ, дизайн, правила и промпты для агентов Cursor",
+      "tags": [],
+      "hidden": false,
+      "pin": false,
+      "order": null,
+      "updated": "2026-12-18T05:57:01Z",
+      "repoUrl": "https://github.com/bilarius1-tech/vaybik-hub",
+      "protoUrl": null,
+      "preview": null
+    },
     {
       "name": "ask-crane-dashboard",
       "title": "ask-crane-dashboard",
@@ -39,19 +52,6 @@
       "repoUrl": "https://github.com/bilarius1-tech/ihs-school-moscow-concepts",
       "protoUrl": "https://bilarius1-tech.github.io/ihs-school-moscow-concepts/",
       "preview": "previews/ihs-school-moscow-concepts.jpg"
-    },
-    {
-      "name": "vaybik-hub",
-      "title": "vaybik-hub",
-      "description": "Админка хаба Вайбик (vaybik.ru/admin): ТЗ, дизайн, правила и промпты для агентов Cursor",
-      "tags": [],
-      "hidden": false,
-      "pin": false,
-      "order": null,
-      "updated": "2026-12-13T19:45:46Z",
-      "repoUrl": "https://github.com/bilarius1-tech/vaybik-hub",
-      "protoUrl": null,
-      "preview": null
     },
     {
       "name": "vaybik-konstruktor",
